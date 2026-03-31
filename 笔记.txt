@@ -1,0 +1,8 @@
+SAA01-HW： 入门案例
+SAA02-Duomoxing： 多大模型共存;多个chatmodel的使用
+SAA03-Ollama： 使用本地部署的大模型
+SAA04-ChatClient: chatclient的使用；比chatmodel功能更多；多个chatclient的使用
+SAA05-Prompt： 用chatclient来添加提示词，增强
+SAA06-Embedding: 将(也可以是数据库的)数据进行向量化后，然后用户输入提示词，进行相似匹配（余弦相似度）；
+                 利用ZhiPuAiEmbeddingModel
+                 支持文件检索
